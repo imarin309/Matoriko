@@ -42,12 +42,15 @@ export const GOAL_THEMES: GoalTheme[] = [
 const font = (size: number) => `400 ${size}px ${GOAL_FONT}`;
 
 function fitText(ctx: CanvasRenderingContext2D, text: string, area: TextArea) {
-  for (let size = area.maxFontSize; ; size -= 2) {
+  let size = area.maxFontSize;
+  for (;;) {
     ctx.font = font(size);
     const lines = wrapText(ctx, text, TEXT_WIDTH);
-    if (lines.length * size * area.lineHeight <= area.height || size <= 2) {
-      return { size, lines };
-    }
+    // wrapTextは句読点を幅の外にぶら下げるが、プレビューのtextareaは折り返すため、行数がずれる
+    const fitsWidth = lines.every((line) => ctx.measureText(line).width <= TEXT_WIDTH);
+    const fitsHeight = lines.length * size * area.lineHeight <= area.height;
+    if (fitsWidth && fitsHeight) return { size, lines };
+    size = size > 2 ? size - 2 : size * 0.9;
   }
 }
 
