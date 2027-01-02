@@ -61,6 +61,13 @@ export const PAGE_META: Record<string, PageMeta> = {
     shortName: 'message',
     iconPrefix: '/icons/apps/message',
   },
+  '/goal': {
+    title: 'goal | Matoriko',
+    description:
+      'こうなれたらいいな、と思うことを書いておくカード。目標とひとことを書いて、背景色を選んだら、そのまま1枚の画像として保存できます。',
+    shortName: 'goal',
+    iconPrefix: '/icons/apps/goal',
+  },
   '/pomodoro': {
     title: '25timer | Matoriko',
     description:

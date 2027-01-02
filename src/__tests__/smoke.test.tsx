@@ -8,6 +8,7 @@ import { DiaryPage } from '../pages/DiaryPage';
 import { MemoryPage } from '../pages/MemoryPage';
 import { TravelItineraryPage } from '../pages/TravelItineraryPage';
 import { MessageCardPage } from '../pages/MessageCardPage';
+import { GoalPage } from '../pages/GoalPage';
 import { PomodoroPage } from '../pages/PomodoroPage';
 import { ShelfPage } from '../pages/ShelfPage';
 import { MurmurPage } from '../pages/MurmurPage';
@@ -21,6 +22,7 @@ const routes = [
   { path: '/memory', label: 'MemoryPage' },
   { path: '/travel', label: 'TravelItineraryPage' },
   { path: '/message', label: 'MessageCardPage' },
+  { path: '/goal', label: 'GoalPage' },
   { path: '/pomodoro', label: 'PomodoroPage' },
   { path: '/shelf', label: 'ShelfPage' },
   { path: '/murmur', label: 'MurmurPage' },
@@ -38,6 +40,7 @@ function renderAt(path: string) {
         <Route path="/memory" element={<MemoryPage />} />
         <Route path="/travel" element={<TravelItineraryPage />} />
         <Route path="/message" element={<MessageCardPage />} />
+        <Route path="/goal" element={<GoalPage />} />
         <Route path="/pomodoro" element={<PomodoroPage />} />
         <Route path="/shelf" element={<ShelfPage />} />
         <Route path="/murmur" element={<MurmurPage />} />

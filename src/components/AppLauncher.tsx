@@ -102,6 +102,14 @@ export function AppLauncher() {
               <span className="launcher-item-label">message</span>
             </Link>
             <Link
+              to="/goal"
+              className="launcher-item"
+              onClick={() => setShowLauncher(false)}
+            >
+              <img src="/assets/anpan/funny.png" alt="" className="w-5 h-5 shrink-0 object-cover" />
+              <span className="launcher-item-label">goal</span>
+            </Link>
+            <Link
               to="/pomodoro"
               className="launcher-item"
               onClick={() => setShowLauncher(false)}
